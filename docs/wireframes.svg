@@ -1,0 +1,366 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1200" viewBox="0 0 1120 1200" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f28c28"/></marker></defs>
+<rect width="100%" height="100%" fill="#fafafa"/>
+<text x="40" y="42" font-size="22" font-weight="bold" fill="#222">Recipe Finder: wireframes</text>
+<rect x="40" y="70" width="230" height="470" rx="28" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect x="125" y="80" width="60" height="6" rx="3" fill="#333" stroke="none" stroke-width="1"/>
+<line x1="41" y1="490" x2="269" y2="490" stroke="#ccc" stroke-width="1"/>
+<circle cx="63.0" cy="506" r="6" fill="none" stroke="#f28c28" stroke-width="1.5"/>
+<text x="63.0" y="526" font-size="9" font-weight="bold" fill="#f28c28" text-anchor="middle">Recipes</text>
+<circle cx="109.0" cy="506" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="109.0" y="526" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Kitchen</text>
+<circle cx="155.0" cy="506" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="155.0" y="526" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Favorites</text>
+<circle cx="201.0" cy="506" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="201.0" y="526" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Plan</text>
+<circle cx="247.0" cy="506" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="247.0" y="526" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Shop</text>
+<text x="256" y="110" font-size="11" font-weight="normal" fill="#f28c28" text-anchor="end">Surprise me</text>
+<text x="54" y="136" font-size="20" font-weight="bold" fill="#222" text-anchor="start">Recipes</text>
+<rect x="54" y="146" width="202" height="26" rx="8" fill="#eee" stroke="none" stroke-width="1"/>
+<text x="64" y="163" font-size="11" font-weight="normal" fill="#999" text-anchor="start">Search by name or ingredient</text>
+<rect x="54" y="180" width="36" height="22" rx="11" fill="#f28c28" stroke="none" stroke-width="1"/>
+<text x="72.0" y="195" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">All</text>
+<rect x="96" y="180" width="44" height="22" rx="11" fill="#eee" stroke="none" stroke-width="1"/>
+<text x="118.0" y="195" font-size="10" font-weight="normal" fill="#555" text-anchor="middle">Beef</text>
+<rect x="146" y="180" width="58" height="22" rx="11" fill="#eee" stroke="none" stroke-width="1"/>
+<text x="175.0" y="195" font-size="10" font-weight="normal" fill="#555" text-anchor="middle">Chicken</text>
+<rect x="210" y="180" width="58" height="22" rx="11" fill="#eee" stroke="none" stroke-width="1"/>
+<text x="239.0" y="195" font-size="10" font-weight="normal" fill="#555" text-anchor="middle">Dessert</text>
+<rect x="54" y="214" width="40" height="40" rx="4" fill="#e6e6e6" stroke="#999" stroke-width="1"/>
+<line x1="54" y1="214" x2="94" y2="254" stroke="#aaa" stroke-width="1"/>
+<line x1="94" y1="214" x2="54" y2="254" stroke="#aaa" stroke-width="1"/>
+<rect x="104" y="224" width="110" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<rect x="104" y="239" width="60" height="7" rx="3.5" fill="#e0e0e0" stroke="none" stroke-width="1"/>
+<text x="252" y="239" font-size="16" font-weight="normal" fill="#999" text-anchor="end">›</text>
+<line x1="54" y1="261" x2="256" y2="261" stroke="#e5e5e5" stroke-width="1"/>
+<rect x="54" y="268" width="40" height="40" rx="4" fill="#e6e6e6" stroke="#999" stroke-width="1"/>
+<line x1="54" y1="268" x2="94" y2="308" stroke="#aaa" stroke-width="1"/>
+<line x1="94" y1="268" x2="54" y2="308" stroke="#aaa" stroke-width="1"/>
+<rect x="104" y="278" width="110" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<rect x="104" y="293" width="60" height="7" rx="3.5" fill="#e0e0e0" stroke="none" stroke-width="1"/>
+<text x="252" y="293" font-size="16" font-weight="normal" fill="#999" text-anchor="end">›</text>
+<line x1="54" y1="315" x2="256" y2="315" stroke="#e5e5e5" stroke-width="1"/>
+<rect x="54" y="322" width="40" height="40" rx="4" fill="#e6e6e6" stroke="#999" stroke-width="1"/>
+<line x1="54" y1="322" x2="94" y2="362" stroke="#aaa" stroke-width="1"/>
+<line x1="94" y1="322" x2="54" y2="362" stroke="#aaa" stroke-width="1"/>
+<rect x="104" y="332" width="110" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<rect x="104" y="347" width="60" height="7" rx="3.5" fill="#e0e0e0" stroke="none" stroke-width="1"/>
+<text x="252" y="347" font-size="16" font-weight="normal" fill="#999" text-anchor="end">›</text>
+<line x1="54" y1="369" x2="256" y2="369" stroke="#e5e5e5" stroke-width="1"/>
+<rect x="54" y="376" width="40" height="40" rx="4" fill="#e6e6e6" stroke="#999" stroke-width="1"/>
+<line x1="54" y1="376" x2="94" y2="416" stroke="#aaa" stroke-width="1"/>
+<line x1="94" y1="376" x2="54" y2="416" stroke="#aaa" stroke-width="1"/>
+<rect x="104" y="386" width="110" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<rect x="104" y="401" width="60" height="7" rx="3.5" fill="#e0e0e0" stroke="none" stroke-width="1"/>
+<text x="252" y="401" font-size="16" font-weight="normal" fill="#999" text-anchor="end">›</text>
+<line x1="54" y1="423" x2="256" y2="423" stroke="#e5e5e5" stroke-width="1"/>
+<rect x="54" y="430" width="40" height="40" rx="4" fill="#e6e6e6" stroke="#999" stroke-width="1"/>
+<line x1="54" y1="430" x2="94" y2="470" stroke="#aaa" stroke-width="1"/>
+<line x1="94" y1="430" x2="54" y2="470" stroke="#aaa" stroke-width="1"/>
+<rect x="104" y="440" width="110" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<rect x="104" y="455" width="60" height="7" rx="3.5" fill="#e0e0e0" stroke="none" stroke-width="1"/>
+<text x="252" y="455" font-size="16" font-weight="normal" fill="#999" text-anchor="end">›</text>
+<line x1="54" y1="477" x2="256" y2="477" stroke="#e5e5e5" stroke-width="1"/>
+<rect x="310" y="70" width="230" height="470" rx="28" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect x="395" y="80" width="60" height="6" rx="3" fill="#333" stroke="none" stroke-width="1"/>
+<line x1="311" y1="490" x2="539" y2="490" stroke="#ccc" stroke-width="1"/>
+<circle cx="333.0" cy="506" r="6" fill="none" stroke="#f28c28" stroke-width="1.5"/>
+<text x="333.0" y="526" font-size="9" font-weight="bold" fill="#f28c28" text-anchor="middle">Recipes</text>
+<circle cx="379.0" cy="506" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="379.0" y="526" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Kitchen</text>
+<circle cx="425.0" cy="506" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="425.0" y="526" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Favorites</text>
+<circle cx="471.0" cy="506" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="471.0" y="526" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Plan</text>
+<circle cx="517.0" cy="506" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="517.0" y="526" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Shop</text>
+<text x="324" y="110" font-size="11" font-weight="normal" fill="#f28c28" text-anchor="start">‹ Recipes</text>
+<rect x="324" y="120" width="202" height="110" rx="4" fill="#e6e6e6" stroke="#999" stroke-width="1"/>
+<line x1="324" y1="120" x2="526" y2="230" stroke="#aaa" stroke-width="1"/>
+<line x1="526" y1="120" x2="324" y2="230" stroke="#aaa" stroke-width="1"/>
+<text x="324" y="254" font-size="16" font-weight="bold" fill="#222" text-anchor="start">Teriyaki Chicken</text>
+<text x="324" y="271" font-size="11" font-weight="normal" fill="#888" text-anchor="start">Chicken · Japanese</text>
+<rect x="324" y="280" width="62" height="24" rx="6" fill="#fdeedd" stroke="#f28c28" stroke-width="1"/>
+<text x="355" y="296" font-size="10" font-weight="bold" fill="#f28c28" text-anchor="middle">♥ Save</text>
+<rect x="394" y="280" width="62" height="24" rx="6" fill="#fdeedd" stroke="#f28c28" stroke-width="1"/>
+<text x="425" y="296" font-size="10" font-weight="bold" fill="#f28c28" text-anchor="middle">Plan ▾</text>
+<rect x="464" y="280" width="62" height="24" rx="6" fill="#fdeedd" stroke="#f28c28" stroke-width="1"/>
+<text x="495" y="296" font-size="10" font-weight="bold" fill="#f28c28" text-anchor="middle">Shop +</text>
+<text x="324" y="326" font-size="13" font-weight="bold" fill="#222" text-anchor="start">Ingredients</text>
+<text x="324" y="344" font-size="11" font-weight="normal" fill="#222" text-anchor="start">•</text>
+<rect x="334" y="336" width="90" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<rect x="490" y="336" width="36" height="8" rx="4.0" fill="#e0e0e0" stroke="none" stroke-width="1"/>
+<text x="324" y="361" font-size="11" font-weight="normal" fill="#222" text-anchor="start">•</text>
+<rect x="334" y="353" width="90" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<rect x="490" y="353" width="36" height="8" rx="4.0" fill="#e0e0e0" stroke="none" stroke-width="1"/>
+<text x="324" y="378" font-size="11" font-weight="normal" fill="#222" text-anchor="start">•</text>
+<rect x="334" y="370" width="90" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<rect x="490" y="370" width="36" height="8" rx="4.0" fill="#e0e0e0" stroke="none" stroke-width="1"/>
+<text x="324" y="395" font-size="11" font-weight="normal" fill="#222" text-anchor="start">•</text>
+<rect x="334" y="387" width="90" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<rect x="490" y="387" width="36" height="8" rx="4.0" fill="#e0e0e0" stroke="none" stroke-width="1"/>
+<text x="324" y="412" font-size="11" font-weight="normal" fill="#222" text-anchor="start">•</text>
+<rect x="334" y="404" width="90" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<rect x="490" y="404" width="36" height="8" rx="4.0" fill="#e0e0e0" stroke="none" stroke-width="1"/>
+<text x="324" y="436" font-size="13" font-weight="bold" fill="#222" text-anchor="start">Instructions</text>
+<rect x="324" y="445" width="202" height="6" rx="3.0" fill="#ddd" stroke="none" stroke-width="1"/>
+<rect x="324" y="456" width="190" height="6" rx="3.0" fill="#ddd" stroke="none" stroke-width="1"/>
+<rect x="324" y="467" width="202" height="6" rx="3.0" fill="#ddd" stroke="none" stroke-width="1"/>
+<rect x="324" y="478" width="120" height="6" rx="3.0" fill="#ddd" stroke="none" stroke-width="1"/>
+<rect x="580" y="70" width="230" height="470" rx="28" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect x="665" y="80" width="60" height="6" rx="3" fill="#333" stroke="none" stroke-width="1"/>
+<line x1="581" y1="490" x2="809" y2="490" stroke="#ccc" stroke-width="1"/>
+<circle cx="603.0" cy="506" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="603.0" y="526" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Recipes</text>
+<circle cx="649.0" cy="506" r="6" fill="none" stroke="#f28c28" stroke-width="1.5"/>
+<text x="649.0" y="526" font-size="9" font-weight="bold" fill="#f28c28" text-anchor="middle">Kitchen</text>
+<circle cx="695.0" cy="506" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="695.0" y="526" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Favorites</text>
+<circle cx="741.0" cy="506" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="741.0" y="526" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Plan</text>
+<circle cx="787.0" cy="506" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="787.0" y="526" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Shop</text>
+<text x="594" y="136" font-size="20" font-weight="bold" fill="#222" text-anchor="start">My Kitchen</text>
+<text x="594" y="160" font-size="9" font-weight="bold" fill="#888" text-anchor="start">ADD FOOD</text>
+<rect x="594" y="166" width="202" height="26" rx="8" fill="#eee" stroke="none" stroke-width="1"/>
+<text x="604" y="183" font-size="11" font-weight="normal" fill="#222" text-anchor="start">chi|</text>
+<text x="600" y="212" font-size="11" font-weight="normal" fill="#f28c28" text-anchor="start">⊕  Chicken</text>
+<line x1="594" y1="218" x2="796" y2="218" stroke="#eee" stroke-width="1"/>
+<text x="600" y="234" font-size="11" font-weight="normal" fill="#f28c28" text-anchor="start">⊕  Chicken Breast</text>
+<line x1="594" y1="240" x2="796" y2="240" stroke="#eee" stroke-width="1"/>
+<text x="600" y="256" font-size="11" font-weight="normal" fill="#f28c28" text-anchor="start">⊕  Chickpeas</text>
+<line x1="594" y1="262" x2="796" y2="262" stroke="#eee" stroke-width="1"/>
+<text x="594" y="282" font-size="9" font-weight="bold" fill="#888" text-anchor="start">IN MY KITCHEN</text>
+<rect x="594" y="290" width="202" height="26" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="602" y="307" font-size="11" font-weight="normal" fill="#222" text-anchor="start">Chicken</text>
+<line x1="594" y1="316" x2="796" y2="316" stroke="#eee" stroke-width="1"/>
+<rect x="594" y="318" width="202" height="26" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="602" y="335" font-size="11" font-weight="normal" fill="#222" text-anchor="start">Garlic</text>
+<line x1="594" y1="344" x2="796" y2="344" stroke="#eee" stroke-width="1"/>
+<rect x="594" y="346" width="202" height="26" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="602" y="363" font-size="11" font-weight="normal" fill="#222" text-anchor="start">Rice</text>
+<line x1="594" y1="372" x2="796" y2="372" stroke="#eee" stroke-width="1"/>
+<rect x="594" y="374" width="202" height="26" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="602" y="391" font-size="11" font-weight="normal" fill="#222" text-anchor="start">Onion</text>
+<line x1="594" y1="400" x2="796" y2="400" stroke="#eee" stroke-width="1"/>
+<rect x="594" y="442" width="202" height="38" rx="10" fill="#f28c28" stroke="none" stroke-width="1"/>
+<text x="695" y="466" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">Find recipes I can make</text>
+<rect x="850" y="70" width="230" height="470" rx="28" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect x="935" y="80" width="60" height="6" rx="3" fill="#333" stroke="none" stroke-width="1"/>
+<line x1="851" y1="490" x2="1079" y2="490" stroke="#ccc" stroke-width="1"/>
+<circle cx="873.0" cy="506" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="873.0" y="526" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Recipes</text>
+<circle cx="919.0" cy="506" r="6" fill="none" stroke="#f28c28" stroke-width="1.5"/>
+<text x="919.0" y="526" font-size="9" font-weight="bold" fill="#f28c28" text-anchor="middle">Kitchen</text>
+<circle cx="965.0" cy="506" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="965.0" y="526" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Favorites</text>
+<circle cx="1011.0" cy="506" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="1011.0" y="526" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Plan</text>
+<circle cx="1057.0" cy="506" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="1057.0" y="526" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Shop</text>
+<text x="864" y="110" font-size="11" font-weight="normal" fill="#f28c28" text-anchor="start">‹ My Kitchen</text>
+<text x="965.0" y="132" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">Recipes I Can Make</text>
+<rect x="864" y="144" width="202" height="30" rx="6" fill="#f3f3f3" stroke="none" stroke-width="1"/>
+<text x="872" y="163" font-size="9" font-weight="normal" fill="#888" text-anchor="start">No recipes use: chiken. Check spelling.</text>
+<text x="864" y="192" font-size="9" font-weight="bold" fill="#888" text-anchor="start">24 RECIPES</text>
+<rect x="864" y="200" width="40" height="40" rx="4" fill="#e6e6e6" stroke="#999" stroke-width="1"/>
+<line x1="864" y1="200" x2="904" y2="240" stroke="#aaa" stroke-width="1"/>
+<line x1="904" y1="200" x2="864" y2="240" stroke="#aaa" stroke-width="1"/>
+<rect x="914" y="210" width="110" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<text x="914" y="232" font-size="9" font-weight="bold" fill="#f28c28" text-anchor="start">Uses 4 of your 4</text>
+<text x="1062" y="225" font-size="16" font-weight="normal" fill="#999" text-anchor="end">›</text>
+<line x1="864" y1="247" x2="1066" y2="247" stroke="#e5e5e5" stroke-width="1"/>
+<rect x="864" y="254" width="40" height="40" rx="4" fill="#e6e6e6" stroke="#999" stroke-width="1"/>
+<line x1="864" y1="254" x2="904" y2="294" stroke="#aaa" stroke-width="1"/>
+<line x1="904" y1="254" x2="864" y2="294" stroke="#aaa" stroke-width="1"/>
+<rect x="914" y="264" width="110" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<text x="914" y="286" font-size="9" font-weight="bold" fill="#f28c28" text-anchor="start">Uses 3 of your 4</text>
+<text x="1062" y="279" font-size="16" font-weight="normal" fill="#999" text-anchor="end">›</text>
+<line x1="864" y1="301" x2="1066" y2="301" stroke="#e5e5e5" stroke-width="1"/>
+<rect x="864" y="308" width="40" height="40" rx="4" fill="#e6e6e6" stroke="#999" stroke-width="1"/>
+<line x1="864" y1="308" x2="904" y2="348" stroke="#aaa" stroke-width="1"/>
+<line x1="904" y1="308" x2="864" y2="348" stroke="#aaa" stroke-width="1"/>
+<rect x="914" y="318" width="110" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<text x="914" y="340" font-size="9" font-weight="bold" fill="#f28c28" text-anchor="start">Uses 3 of your 4</text>
+<text x="1062" y="333" font-size="16" font-weight="normal" fill="#999" text-anchor="end">›</text>
+<line x1="864" y1="355" x2="1066" y2="355" stroke="#e5e5e5" stroke-width="1"/>
+<rect x="864" y="362" width="40" height="40" rx="4" fill="#e6e6e6" stroke="#999" stroke-width="1"/>
+<line x1="864" y1="362" x2="904" y2="402" stroke="#aaa" stroke-width="1"/>
+<line x1="904" y1="362" x2="864" y2="402" stroke="#aaa" stroke-width="1"/>
+<rect x="914" y="372" width="110" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<text x="914" y="394" font-size="9" font-weight="bold" fill="#f28c28" text-anchor="start">Uses 2 of your 4</text>
+<text x="1062" y="387" font-size="16" font-weight="normal" fill="#999" text-anchor="end">›</text>
+<line x1="864" y1="409" x2="1066" y2="409" stroke="#e5e5e5" stroke-width="1"/>
+<rect x="864" y="416" width="40" height="40" rx="4" fill="#e6e6e6" stroke="#999" stroke-width="1"/>
+<line x1="864" y1="416" x2="904" y2="456" stroke="#aaa" stroke-width="1"/>
+<line x1="904" y1="416" x2="864" y2="456" stroke="#aaa" stroke-width="1"/>
+<rect x="914" y="426" width="110" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<text x="914" y="448" font-size="9" font-weight="bold" fill="#f28c28" text-anchor="start">Uses 1 of your 4</text>
+<text x="1062" y="441" font-size="16" font-weight="normal" fill="#999" text-anchor="end">›</text>
+<line x1="864" y1="463" x2="1066" y2="463" stroke="#e5e5e5" stroke-width="1"/>
+<rect x="40" y="640" width="230" height="470" rx="28" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect x="125" y="650" width="60" height="6" rx="3" fill="#333" stroke="none" stroke-width="1"/>
+<line x1="41" y1="1060" x2="269" y2="1060" stroke="#ccc" stroke-width="1"/>
+<circle cx="63.0" cy="1076" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="63.0" y="1096" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Recipes</text>
+<circle cx="109.0" cy="1076" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="109.0" y="1096" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Kitchen</text>
+<circle cx="155.0" cy="1076" r="6" fill="none" stroke="#f28c28" stroke-width="1.5"/>
+<text x="155.0" y="1096" font-size="9" font-weight="bold" fill="#f28c28" text-anchor="middle">Favorites</text>
+<circle cx="201.0" cy="1076" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="201.0" y="1096" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Plan</text>
+<circle cx="247.0" cy="1076" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="247.0" y="1096" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Shop</text>
+<text x="54" y="706" font-size="20" font-weight="bold" fill="#222" text-anchor="start">Favorites</text>
+<rect x="54" y="724" width="40" height="40" rx="4" fill="#e6e6e6" stroke="#999" stroke-width="1"/>
+<line x1="54" y1="724" x2="94" y2="764" stroke="#aaa" stroke-width="1"/>
+<line x1="94" y1="724" x2="54" y2="764" stroke="#aaa" stroke-width="1"/>
+<rect x="104" y="734" width="110" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<rect x="104" y="749" width="60" height="7" rx="3.5" fill="#e0e0e0" stroke="none" stroke-width="1"/>
+<text x="252" y="749" font-size="16" font-weight="normal" fill="#999" text-anchor="end">›</text>
+<line x1="54" y1="771" x2="256" y2="771" stroke="#e5e5e5" stroke-width="1"/>
+<rect x="54" y="778" width="40" height="40" rx="4" fill="#e6e6e6" stroke="#999" stroke-width="1"/>
+<line x1="54" y1="778" x2="94" y2="818" stroke="#aaa" stroke-width="1"/>
+<line x1="94" y1="778" x2="54" y2="818" stroke="#aaa" stroke-width="1"/>
+<rect x="104" y="788" width="110" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<rect x="104" y="803" width="60" height="7" rx="3.5" fill="#e0e0e0" stroke="none" stroke-width="1"/>
+<text x="252" y="803" font-size="16" font-weight="normal" fill="#999" text-anchor="end">›</text>
+<line x1="54" y1="825" x2="256" y2="825" stroke="#e5e5e5" stroke-width="1"/>
+<rect x="54" y="832" width="40" height="40" rx="4" fill="#e6e6e6" stroke="#999" stroke-width="1"/>
+<line x1="54" y1="832" x2="94" y2="872" stroke="#aaa" stroke-width="1"/>
+<line x1="94" y1="832" x2="54" y2="872" stroke="#aaa" stroke-width="1"/>
+<rect x="104" y="842" width="110" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<rect x="104" y="857" width="60" height="7" rx="3.5" fill="#e0e0e0" stroke="none" stroke-width="1"/>
+<text x="252" y="857" font-size="16" font-weight="normal" fill="#999" text-anchor="end">›</text>
+<line x1="54" y1="879" x2="256" y2="879" stroke="#e5e5e5" stroke-width="1"/>
+<rect x="54" y="886" width="40" height="40" rx="4" fill="#e6e6e6" stroke="#999" stroke-width="1"/>
+<line x1="54" y1="886" x2="94" y2="926" stroke="#aaa" stroke-width="1"/>
+<line x1="94" y1="886" x2="54" y2="926" stroke="#aaa" stroke-width="1"/>
+<rect x="104" y="896" width="110" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<rect x="104" y="911" width="60" height="7" rx="3.5" fill="#e0e0e0" stroke="none" stroke-width="1"/>
+<text x="252" y="911" font-size="16" font-weight="normal" fill="#999" text-anchor="end">›</text>
+<line x1="54" y1="933" x2="256" y2="933" stroke="#e5e5e5" stroke-width="1"/>
+<rect x="54" y="940" width="40" height="40" rx="4" fill="#e6e6e6" stroke="#999" stroke-width="1"/>
+<line x1="54" y1="940" x2="94" y2="980" stroke="#aaa" stroke-width="1"/>
+<line x1="94" y1="940" x2="54" y2="980" stroke="#aaa" stroke-width="1"/>
+<rect x="104" y="950" width="110" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<rect x="104" y="965" width="60" height="7" rx="3.5" fill="#e0e0e0" stroke="none" stroke-width="1"/>
+<text x="252" y="965" font-size="16" font-weight="normal" fill="#999" text-anchor="end">›</text>
+<line x1="54" y1="987" x2="256" y2="987" stroke="#e5e5e5" stroke-width="1"/>
+<rect x="200" y="775" width="56" height="46" rx="0" fill="#e5533d" stroke="none" stroke-width="1"/>
+<text x="228" y="802" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">Remove</text>
+<rect x="310" y="640" width="230" height="470" rx="28" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect x="395" y="650" width="60" height="6" rx="3" fill="#333" stroke="none" stroke-width="1"/>
+<line x1="311" y1="1060" x2="539" y2="1060" stroke="#ccc" stroke-width="1"/>
+<circle cx="333.0" cy="1076" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="333.0" y="1096" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Recipes</text>
+<circle cx="379.0" cy="1076" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="379.0" y="1096" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Kitchen</text>
+<circle cx="425.0" cy="1076" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="425.0" y="1096" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Favorites</text>
+<circle cx="471.0" cy="1076" r="6" fill="none" stroke="#f28c28" stroke-width="1.5"/>
+<text x="471.0" y="1096" font-size="9" font-weight="bold" fill="#f28c28" text-anchor="middle">Plan</text>
+<circle cx="517.0" cy="1076" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="517.0" y="1096" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Shop</text>
+<text x="526" y="680" font-size="11" font-weight="normal" fill="#f28c28" text-anchor="end">Clear Week</text>
+<text x="324" y="706" font-size="20" font-weight="bold" fill="#222" text-anchor="start">Meal Plan</text>
+<text x="324" y="734" font-size="9" font-weight="bold" fill="#888" text-anchor="start">MONDAY</text>
+<rect x="324" y="740" width="202" height="46" rx="8" fill="#fff" stroke="#ddd" stroke-width="1"/>
+<rect x="330" y="745" width="36" height="36" rx="4" fill="#e6e6e6" stroke="#999" stroke-width="1"/>
+<line x1="330" y1="745" x2="366" y2="781" stroke="#aaa" stroke-width="1"/>
+<line x1="366" y1="745" x2="330" y2="781" stroke="#aaa" stroke-width="1"/>
+<rect x="376" y="759" width="110" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<text x="520" y="768" font-size="16" font-weight="normal" fill="#999" text-anchor="end">›</text>
+<text x="324" y="804" font-size="9" font-weight="bold" fill="#888" text-anchor="start">TUESDAY</text>
+<rect x="324" y="810" width="202" height="26" rx="8" fill="#fff" stroke="#ddd" stroke-width="1"/>
+<text x="334" y="827" font-size="10" font-weight="normal" fill="#999" text-anchor="start">Nothing planned</text>
+<text x="324" y="854" font-size="9" font-weight="bold" fill="#888" text-anchor="start">WEDNESDAY</text>
+<rect x="324" y="860" width="202" height="46" rx="8" fill="#fff" stroke="#ddd" stroke-width="1"/>
+<rect x="330" y="865" width="36" height="36" rx="4" fill="#e6e6e6" stroke="#999" stroke-width="1"/>
+<line x1="330" y1="865" x2="366" y2="901" stroke="#aaa" stroke-width="1"/>
+<line x1="366" y1="865" x2="330" y2="901" stroke="#aaa" stroke-width="1"/>
+<rect x="376" y="879" width="110" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<text x="520" y="888" font-size="16" font-weight="normal" fill="#999" text-anchor="end">›</text>
+<text x="324" y="924" font-size="9" font-weight="bold" fill="#888" text-anchor="start">THURSDAY</text>
+<rect x="324" y="930" width="202" height="26" rx="8" fill="#fff" stroke="#ddd" stroke-width="1"/>
+<text x="334" y="947" font-size="10" font-weight="normal" fill="#999" text-anchor="start">Nothing planned</text>
+<text x="324" y="974" font-size="9" font-weight="bold" fill="#888" text-anchor="start">FRIDAY</text>
+<rect x="324" y="980" width="202" height="26" rx="8" fill="#fff" stroke="#ddd" stroke-width="1"/>
+<text x="334" y="997" font-size="10" font-weight="normal" fill="#999" text-anchor="start">Nothing planned</text>
+<rect x="580" y="640" width="230" height="470" rx="28" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect x="665" y="650" width="60" height="6" rx="3" fill="#333" stroke="none" stroke-width="1"/>
+<line x1="581" y1="1060" x2="809" y2="1060" stroke="#ccc" stroke-width="1"/>
+<circle cx="603.0" cy="1076" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="603.0" y="1096" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Recipes</text>
+<circle cx="649.0" cy="1076" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="649.0" y="1096" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Kitchen</text>
+<circle cx="695.0" cy="1076" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="695.0" y="1096" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Favorites</text>
+<circle cx="741.0" cy="1076" r="6" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="741.0" y="1096" font-size="9" font-weight="normal" fill="#888" text-anchor="middle">Plan</text>
+<circle cx="787.0" cy="1076" r="6" fill="none" stroke="#f28c28" stroke-width="1.5"/>
+<text x="787.0" y="1096" font-size="9" font-weight="bold" fill="#f28c28" text-anchor="middle">Shop</text>
+<text x="796" y="680" font-size="11" font-weight="normal" fill="#f28c28" text-anchor="end">Clear Bought</text>
+<text x="594" y="706" font-size="20" font-weight="bold" fill="#222" text-anchor="start">Shopping List</text>
+<rect x="594" y="720" width="160" height="28" rx="8" fill="#eee" stroke="none" stroke-width="1"/>
+<text x="604" y="738" font-size="11" font-weight="normal" fill="#999" text-anchor="start">Add an item</text>
+<text x="796" y="738" font-size="12" font-weight="bold" fill="#f28c28" text-anchor="end">Add</text>
+<text x="594" y="770" font-size="9" font-weight="bold" fill="#888" text-anchor="start">TO BUY</text>
+<circle cx="602" cy="794" r="7" fill="none" stroke="#999" stroke-width="1.5"/>
+<rect x="618" y="786" width="90" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<rect x="618" y="799" width="70" height="6" rx="3.0" fill="#e5e5e5" stroke="none" stroke-width="1"/>
+<rect x="760" y="790" width="36" height="8" rx="4.0" fill="#e0e0e0" stroke="none" stroke-width="1"/>
+<line x1="594" y1="812" x2="796" y2="812" stroke="#eee" stroke-width="1"/>
+<circle cx="602" cy="830" r="7" fill="none" stroke="#999" stroke-width="1.5"/>
+<rect x="618" y="822" width="90" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<rect x="618" y="835" width="70" height="6" rx="3.0" fill="#e5e5e5" stroke="none" stroke-width="1"/>
+<rect x="760" y="826" width="36" height="8" rx="4.0" fill="#e0e0e0" stroke="none" stroke-width="1"/>
+<line x1="594" y1="848" x2="796" y2="848" stroke="#eee" stroke-width="1"/>
+<circle cx="602" cy="866" r="7" fill="none" stroke="#999" stroke-width="1.5"/>
+<rect x="618" y="858" width="90" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<rect x="618" y="871" width="70" height="6" rx="3.0" fill="#e5e5e5" stroke="none" stroke-width="1"/>
+<rect x="760" y="862" width="36" height="8" rx="4.0" fill="#e0e0e0" stroke="none" stroke-width="1"/>
+<line x1="594" y1="884" x2="796" y2="884" stroke="#eee" stroke-width="1"/>
+<circle cx="602" cy="902" r="7" fill="none" stroke="#999" stroke-width="1.5"/>
+<rect x="618" y="894" width="90" height="8" rx="4.0" fill="#ccc" stroke="none" stroke-width="1"/>
+<rect x="618" y="907" width="70" height="6" rx="3.0" fill="#e5e5e5" stroke="none" stroke-width="1"/>
+<rect x="760" y="898" width="36" height="8" rx="4.0" fill="#e0e0e0" stroke="none" stroke-width="1"/>
+<line x1="594" y1="920" x2="796" y2="920" stroke="#eee" stroke-width="1"/>
+<text x="594" y="940" font-size="9" font-weight="bold" fill="#888" text-anchor="start">BOUGHT</text>
+<circle cx="602" cy="964" r="7" fill="#34a853" stroke="#34a853" stroke-width="1.5"/>
+<text x="602" y="968" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">✓</text>
+<rect x="618" y="960" width="90" height="8" rx="4.0" fill="#e3e3e3" stroke="none" stroke-width="1"/>
+<line x1="616" y1="964" x2="712" y2="964" stroke="#999" stroke-width="1.5"/>
+<rect x="760" y="960" width="36" height="8" rx="4.0" fill="#eee" stroke="none" stroke-width="1"/>
+<circle cx="602" cy="1000" r="7" fill="#34a853" stroke="#34a853" stroke-width="1.5"/>
+<text x="602" y="1004" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">✓</text>
+<rect x="618" y="996" width="90" height="8" rx="4.0" fill="#e3e3e3" stroke="none" stroke-width="1"/>
+<line x1="616" y1="1000" x2="712" y2="1000" stroke="#999" stroke-width="1.5"/>
+<rect x="760" y="996" width="36" height="8" rx="4.0" fill="#eee" stroke="none" stroke-width="1"/>
+<text x="155.0" y="568" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">1. Search &amp; browse</text>
+<text x="155.0" y="586" font-size="11" font-weight="normal" fill="#666" text-anchor="middle">Search by name or ingredient,</text>
+<text x="155.0" y="601" font-size="11" font-weight="normal" fill="#666" text-anchor="middle">see All recipes or a category</text>
+<text x="425.0" y="568" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">2. Recipe details</text>
+<text x="425.0" y="586" font-size="11" font-weight="normal" fill="#666" text-anchor="middle">Photo, ingredients, steps.</text>
+<text x="425.0" y="601" font-size="11" font-weight="normal" fill="#666" text-anchor="middle">Save ♥, add to a day, add to list</text>
+<text x="695.0" y="568" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">3. My Kitchen</text>
+<text x="695.0" y="586" font-size="11" font-weight="normal" fill="#666" text-anchor="middle">Add the food you have at home.</text>
+<text x="695.0" y="601" font-size="11" font-weight="normal" fill="#666" text-anchor="middle">Suggestions while you type</text>
+<text x="965.0" y="568" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">4. Recipes I can make</text>
+<text x="965.0" y="586" font-size="11" font-weight="normal" fill="#666" text-anchor="middle">Best matches first:</text>
+<text x="965.0" y="601" font-size="11" font-weight="normal" fill="#666" text-anchor="middle">“Uses 3 of your 4”</text>
+<text x="155.0" y="1138" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">5. Favorites</text>
+<text x="155.0" y="1156" font-size="11" font-weight="normal" fill="#666" text-anchor="middle">Saved recipes (SwiftData).</text>
+<text x="155.0" y="1171" font-size="11" font-weight="normal" fill="#666" text-anchor="middle">Tap to open, swipe to remove</text>
+<text x="425.0" y="1138" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">6. Weekly meal plan</text>
+<text x="425.0" y="1156" font-size="11" font-weight="normal" fill="#666" text-anchor="middle">Recipes for each day of the week.</text>
+<text x="425.0" y="1171" font-size="11" font-weight="normal" fill="#666" text-anchor="middle">Swipe to remove, clear the week</text>
+<text x="695.0" y="1138" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">7. Shopping list</text>
+<text x="695.0" y="1156" font-size="11" font-weight="normal" fill="#666" text-anchor="middle">Ingredients from recipes + your own.</text>
+<text x="695.0" y="1171" font-size="11" font-weight="normal" fill="#666" text-anchor="middle">Tap to check off</text>
+<line x1="274" y1="300" x2="304" y2="300" stroke="#f28c28" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="289.0" y="292" font-size="10" font-weight="bold" fill="#f28c28" text-anchor="middle">tap</text>
+<line x1="814" y1="470" x2="844" y2="470" stroke="#f28c28" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="829.0" y="462" font-size="10" font-weight="bold" fill="#f28c28" text-anchor="middle">find</text>
+</svg>
